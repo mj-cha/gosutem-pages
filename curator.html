@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>고수템 미니 웹앱 · 다나와·퀘이사존·쿠팡·중고 가격비교 가방</title>
+<title>[쿠팡 파트너스] 고수템 미니 웹앱 · 다나와·퀘이사존·쿠팡·중고 가격비교 가방</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
 *{box-sizing:border-box}html{scroll-behavior:smooth}
@@ -12,6 +12,9 @@ h1,h2,h3,h4,p,ul,ol{margin:0;padding:0;list-style:none}button,input,a{font:inher
 .num{font-variant-numeric:tabular-nums}
 .app{max-width:440px;width:100%;margin:0 auto;min-height:100vh;background:#F6F5F1;padding-bottom:84px;box-shadow:0 12px 36px rgba(0,0,0,.08);overflow-x:hidden}
 @media(min-width:484px){body{padding-top:16px}.app{border-radius:22px 22px 0 0;overflow:hidden}}
+.ftc-banner{background:#FFF7CC;border-bottom:2.5px solid #D97706;padding:12px 14px;display:flex;flex-direction:column;gap:5px;text-align:left}
+.ftc-badge{align-self:flex-start;background:#B42318;color:#FFF;font-size:12px;font-weight:800;line-height:1.2;padding:3px 8px;border-radius:5px;letter-spacing:-.01em}
+.ftc-text{font-size:15px;font-weight:800;line-height:1.45;color:#9A1B12;letter-spacing:-.02em}
 .bar{background:#11110F;color:#EAE8E3;font-size:11px;line-height:1.45;padding:7px 12px;text-align:center}
 .in{padding:12px 12px 0;display:flex;flex-direction:column;gap:11px;min-width:0}
 .top-row{display:flex;align-items:center;justify-content:space-between;gap:6px}
@@ -129,10 +132,14 @@ h1,h2,h3,h4,p,ul,ol{margin:0;padding:0;list-style:none}button,input,a{font:inher
 </head>
 <body>
 <div class="app">
+  <aside class="ftc-banner" id="ftc-top-banner" role="note" aria-label="쿠팡 파트너스 경제적 이해관계 안내">
+    <span class="ftc-badge">유료광고 · 쿠팡 파트너스</span>
+    <p class="ftc-text">이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+  </aside>
   <div class="bar">쿠팡 파트너스 링크는 옆에 [제휴]로 투명 표기하며,<br>다나와·에누리·퀘이사존·번개장터 실시간 시세를 차별 없이 함께 연결합니다</div>
   <div class="in">
     <div class="top-row">
-      <span class="brand-tag">고수템 가격비교 · 반광고 가방</span>
+      <span class="brand-tag">고수템 가격비교 · 비추천 선별 가방</span>
       <div class="pbtns">
         <a class="pbtn" href="https://gosutem.com">고수템 본체 ↗</a>
         <button class="pbtn" id="sh">가방 링크 복사</button>
@@ -168,7 +175,7 @@ h1,h2,h3,h4,p,ul,ol{margin:0;padding:0;list-style:none}button,input,a{font:inher
     <div id="notes-box"></div>
     <footer class="foot">
       <span>고수템 미니 웹앱 (GOSUTEM) · 다나와·에누리·퀘이사존·번개장터 교차 비교</span>
-      <span>제휴 링크 구매 시에만 수수료를 제공받으며 추천 순위 영향은 0입니다</span>
+      <span>추천·비추천 분류 및 가격 비교에는 광고비·제휴 수수료 가중치가 0% 반영됩니다</span>
     </footer>
   </div>
 </div>
